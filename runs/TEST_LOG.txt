@@ -1,0 +1,2 @@
+2026-12-04 15:32:50	yolo26s_s0	threshold=unknown (phien Kaggle draft, output bi mat, xem REPORT muc 7)
+2026-12-04 16:03:33	yolo26s_s0	threshold=0.6807

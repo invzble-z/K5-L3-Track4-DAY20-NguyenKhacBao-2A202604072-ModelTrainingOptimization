@@ -1,0 +1,15 @@
+{
+  "id": "baonkvzbz/n20-phase2-techniques",
+  "title": "n20-phase2-techniques",
+  "code_file": "n20_phase2.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": "true",
+  "enable_gpu": "true",
+  "enable_tpu": "false",
+  "enable_internet": "true",
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": ["baonkvzbz/n20-phase1-baseline"],
+  "model_sources": []
+}
